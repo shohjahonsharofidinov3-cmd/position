@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Nosifer", sans-serif;
+
+    background-image: url(./360495af95653db7f8a53728847c359a979bb20b.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+
+.container {
+    width: 1200px;
+    margin: auto;
+}
+
+
+
+.MAINLY {
+    display: flex;
+}
+
+.attack {
+    display: flex;
+
+}
+
+.center {
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    gap: 79px;
+}
+
+
+ul li a {
+    color: yellow;
+}
+
+
+.button {
+    margin-top: 400px;
+    text-align: center;
+
+
+
+}
+
+.three {
+    margin-top: 30px;
+    background: linear-gradient(90deg, rgba(245, 194, 44, 0.96) 0%, #64AA58 28%, #FAFF00 58.5%, #D92E23 100%);
+    width: 692px;
+    height: 120px;
+    font-family: "Nosifer", sans-serif;
+    font-size: 48px;
+    border-width: 11px;
+    
+}
+
+
+.six{
+    font-size: 100px;
+    color: yellow;
+}
